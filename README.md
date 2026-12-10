@@ -6,10 +6,10 @@
 
 > “Transformando ideas complejas en código limpio, escalable y eficiente.”
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jose-antonio-l-39b2ba227)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/orenip)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/orenip?tab=followers)
 [![Portafolio](https://img.shields.io/badge/🌐%20Portafolio-orenip.github.io/Portafolio-0A66C2?style=for-the-badge)](https://orenip.github.io/Portafolio/)
-[![Email](https://img.shields.io/badge/Email-Contactarme-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:josanlopi@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Contactarme-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:`devlyp.soporte@gmail.com)
 
 ---
 
